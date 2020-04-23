@@ -1,0 +1,14 @@
+Should bring you more than wan you get bu yourself with a proper book and a compiler.
+
+Steps:
+* test:
+** test after 
+** TDD
+* paradigm: procedural, OOP (includes SOLID), functional + kata
+** bootstrap
+** history
+* design (micro): clean code + kata
+* design (application): 
+** boostrap : hexa/onion/clean - for Entreprise application only  
+** history : layered (rich/anemic domain), MVC, Spring MVC - drawbacks
+** advanced: CQRS, DDD - constraints
