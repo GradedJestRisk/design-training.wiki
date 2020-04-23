@@ -4,6 +4,8 @@ Steps:
 * test:
 ** test after 
 ** TDD
+** refactoring
+** legacy refactoring
 * paradigm: procedural, OOP (includes SOLID), functional + kata
 ** bootstrap
 ** history
