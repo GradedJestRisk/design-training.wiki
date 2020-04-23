@@ -5,6 +5,7 @@ Design ?
 Design styles :
 * [https://github.com/devcrafting/architecture-styles devcrafting] 
 * [https://github.com/celinegilet/happy-town refactoring from layered architecture]
+* [https://wizardzines.com/zines/networking/ network]
 
 
 Hexagonal:
