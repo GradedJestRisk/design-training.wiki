@@ -7,6 +7,3 @@ Design styles :
 * [https://github.com/celinegilet/happy-town refactoring from layered architecture]
 * [https://wizardzines.com/zines/networking/ network]
 
-
-Hexagonal:
-* paradigm agnostic: you can implement the domain the way you want (procedural, rich/anemic model)
