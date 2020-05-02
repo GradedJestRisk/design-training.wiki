@@ -7,3 +7,7 @@ Design styles :
 * [https://github.com/celinegilet/happy-town refactoring from layered architecture]
 * [https://wizardzines.com/zines/networking/ network]
 
+Programming language paradigm:
+* structured
+* [https://github.com/GradedJestRisk/js-training/blob/master/vanilla/src/object.test.js OOP ?]
+* functional
