@@ -1,4 +1,4 @@
-Should bring you more than wan you get bu yourself with a proper book and a compiler.
+Should bring you more than what you get by yourself with a proper book and a compiler.
 
 Steps:
 * test:
